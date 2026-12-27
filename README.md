@@ -1,3 +1,48 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Private Detector: Bumble's AI Model for Lewd Images
+
+**The image classifier that Bumble built to detect lewd pictures, based on EfficientNetV2, with a pretrained model, an inference script and code for your own fine tuning.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [bumble-tech/private-detector](https://github.com/bumble-tech/private-detector)
+
+Private Detector is the model Bumble released to help apps recognize unwanted lewd images. You can run the pretrained model on your own pictures or fine tune it with your own data.
+
+This SECourses copy adds one install line for `typing-extensions` to the setup steps. For cleaning an image dataset before training, the tools below find broken files, duplicates and pictures with several faces.
+
+## 📖 Guides on furkangozukara.com
+
+- [Captioning, Dataset and Image Processing Tools](https://furkangozukara.com/topics/dataset-tools/): Prepare training data and process images: JoyCaption and Qwen VL captioners, caption editor, batch cropping and resizing, similarity sorting, duplicate finder and class image datasets.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate Image Processing App: 1-Click Batch Cropping, SAM 3.1 Masking](https://www.patreon.com/posts/120352012)**: Ultimate Image Processing Premium turns raw photo folders into training-ready datasets with nine tools, from SAM 3.1 cropping to duplicate removal. ([guide](https://furkangozukara.com/apps/ultimate-image-processing-app-1-click-batch-cropping-sam-3-1-masking/))
+- **[Duplicate Image Finder With imagehash: Move Very Similar Images Fast](https://www.patreon.com/posts/95143007)**: Duplicate image finder script that uses imagehash to find and move duplicate or very similar images into a separate folder with super fast batch processing. ([guide](https://furkangozukara.com/apps/duplicate-image-finder-with-imagehash-move-very-similar-images-fast/))
+- **[Gender Classifier and Multi-Face Remover: Training Image Preprocessor](https://www.patreon.com/posts/92607385)**: Gender Classifier sorts Stable Diffusion training images by gender with RetinaFace and a fine-tuned model, and removes low color and multiple face images. ([guide](https://furkangozukara.com/apps/gender-classifier-and-multi-face-remover-training-image-preprocessor/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # Private Detector
 
 This is the repo for Bumble's *Private Detector*™ model - an image classifier that can detect lewd images.
